@@ -1,0 +1,36 @@
+/* Word Cascade — page chrome around the canvas. The game itself is drawn
+   on the canvas; this file only centres it and keeps the page readable. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0c0c24;
+  color: #f4efe2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  padding: 16px;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  max-width: min(1280px, 96vw);
+  max-height: calc(96vh - 48px);
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #a9a3d6;
+}
