@@ -1,0 +1,308 @@
+// Word Cascade — the dictionary: every word the game accepts, 3 to 8 letters.
+// Plain common English words only; the grid is checked against this list.
+export const WORDS = [
+  // 3 letters
+  'act','add','age','ago','air','all','and','ant','any','ape','apt','arc',
+  'are','arm','art','ash','ask','ate','awe','bad','bag','ban','bar','bat',
+  'bay','bed','bee','beg','bet','bib','bid','big','bin','bit','bob','bow',
+  'box','boy','bud','bug','bun','bus','but','buy','bye','cab','can','cap',
+  'car','cat','cob','cod','cog','cop','cow','coy','cry','cub','cue','cup',
+  'cut','dab','dad','dam','day','den','dew','did','die','dig','dim','dip',
+  'doc','dog','dot','dry','due','dug','ear','eat','eel','egg','ego','elf',
+  'elk','elm','end','era','eve','eye','fan','far','fat','fee','few','fig',
+  'fin','fir','fit','fix','flu','fly','fog','for','fry','fun','fur','gag',
+  'gal','gap','gas','gem','get','gig','gin','god','got','gum','gun','gut',
+  'guy','gym','ham','has','hat','hay','hen','her','hey','hid','him','hip',
+  'his','hit','hog','hop','hot','how','hub','hue','hug','hum','hut','ice',
+  'ill','ink','inn','ion','its','jam','jar','jaw','jet','job','joy','jug',
+  'jut','keg','ken','key','kid','kin','kip','kit','lab','lad','lag','lap',
+  'law','lay','led','leg','let','lid','lie','lip','lit','log','lot','low',
+  'mad','man','map','mar','mat','may','men','met','mix','mob','mom','mop',
+  'mud','mug','mum','nap','net','new','nil','nod','nor','not','now','nut',
+  'oak','oar','oat','odd','off','oil','old','one','opt','our','out','owe',
+  'owl','own','pad','pan','pap','par','pat','paw','pay','pea','peg','pen',
+  'per','pet','pew','pie','pig','pin','pit','ply','pod','pop','pot','pro',
+  'pry','pub','pup','put','rag','ram','ran','rap','rat','raw','ray','red',
+  'rem','rep','rib','rid','rig','rim','rip','rob','rod','rot','row','rub',
+  'rug','rum','run','rut','sad','sag','sap','sat','saw','say','sea','see',
+  'set','sew','sex','she','shy','sin','sip','sir','sis','sit','six','ski',
+  'sky','sly','sob','sod','son','sop','sow','soy','spa','spy','sty','sub',
+  'sud','sue','sum','sun','tab','tag','tan','tap','tar','tax','tea','ten',
+  'the','thy','tie','tin','tip','tit','toe','tom','ton','too','top','tot',
+  'tow','toy','try','tub','tue','tug','tux','two','ump','urb','urn','use',
+  'van','vat','vee','veg','vel','vet','vex','via','vow','war','was','wax',
+  'way','web','wed','wet','who','why','wig','win','wit','woe','wok','won',
+  'wow','wry','yam','yap','yaw','yea','yen','yep','yes','yet','yon','you',
+  'zap','zig','zip','zoo',
+  // 4 letters
+  'able','acid','aged','also','arch','area','army','atom','aunt','auto','away','axis',
+  'baby','back','bake','ball','band','bank','bard','bare','bark','barn','base','bash',
+  'bath','bead','beak','beam','bean','bear','beat','beck','beef','been','beep','beer',
+  'beet','bell','belt','bend','bent','best','beta','bias','bids','bike','bill','bind',
+  'bird','bite','blow','blue','boat','body','boil','bold','bolt','bomb','bond','bone',
+  'book','boom','boot','bore','born','boss','both','bout','bowl','buck','buff','bulb',
+  'bulk','bull','bump','bunk','burn','bury','bush','busy','buzz','cage','cake','call',
+  'calm','came','camp','cane','cape','card','care','cart','case','cash','cast','cave',
+  'cell','cent','chap','char','chat','chef','chew','chin','chip','chop','cite','city',
+  'clad','clam','clan','clap','claw','clay','clip','club','clue','coal','coat','code',
+  'coil','coin','cold','colt','comb','come','comp','cone','cook','cool','cope','copy',
+  'cord','core','cork','corn','cost','cozy','crab','crew','crib','crop','crow','cube',
+  'cuff','cult','curb','cure','curl','cute','damn','dare','dark','dart','dash','data',
+  'date','dawn','dead','deal','dear','debt','deck','deed','deem','deep','deer','dell',
+  'demo','dent','deny','desk','dial','dice','died','diet','dime','dine','ding','dirt',
+  'disc','dish','dive','dock','does','doll','dome','done','door','dose','dove','down',
+  'drag','draw','drew','drip','drop','drum','duck','dude','duet','dull','dump','dune',
+  'dust','duty','each','earl','earn','ease','east','easy','echo','edge','edit','else',
+  'emit','envy','epic','even','ever','evil','exam','exit','face','fact','fade','fail',
+  'fair','fall','fame','fare','farm','fast','fate','fear','feat','feed','feel','feet',
+  'fell','felt','fern','fest','file','fill','film','find','fine','fire','firm','fish',
+  'fist','five','flag','flat','flaw','flea','flee','flew','flex','flip','flow','foam',
+  'foil','fold','folk','fond','font','food','fool','foot','ford','fore','fork','form',
+  'fort','foul','four','free','fret','frog','from','fuel','full','fund','funk','fury',
+  'fuse','fuss','gain','gala','game','gate','gave','gear','gems','gene','germ','gest',
+  'gift','girl','give','glad','glee','glow','glue','goal','goat','gold','golf','gone',
+  'good','gore','gown','grab','gram','gray','grew','grid','grim','grin','grip','grit',
+  'grow','gulf','gust','hair','half','hall','halt','hand','hang','hard','harm','harp',
+  'hate','have','hawk','haze','head','heal','heap','hear','heat','heel','held','hell',
+  'helm','help','herb','herd','here','hero','hers','hide','high','hike','hill','hint',
+  'hire','hold','hole','holy','home','hood','hook','hope','horn','hose','host','hour',
+  'huge','hull','hump','hunt','hurt','hush','icon','idea','idle','inch','into','iron',
+  'item','jail','jazz','jeep','jerk','join','joke','july','jump','june','jury','just',
+  'keen','keep','kept','kick','kill','kind','king','kiss','kite','knee','knew','knit',
+  'knot','know','lace','lack','lady','laid','lake','lamb','lamp','land','lane','lash',
+  'last','late','lava','lawn','lazy','lead','leaf','leak','lean','leap','left','lend',
+  'lens','lent','less','liar','lick','life','lift','like','limb','lime','line','link',
+  'lion','lips','list','live','load','loan','lock','loft','lone','long','look','loom',
+  'loop','lord','lose','loss','lost','loud','love','luck','lump','lung','made','maid',
+  'mail','main','make','male','mall','malt','mama','many','mare','mark','mars','mask',
+  'mass','mast','mate','math','maze','meal','mean','meat','meek','meet','melt','memo',
+  'mend','menu','mere','mess','mice','mild','mile','milk','mill','mind','mine','mint',
+  'miss','mist','moan','mock','mode','mold','mole','monk','mood','moon','moor','more',
+  'morn','most','moth','move','much','muck','mule','muse','must','mute','nail','name',
+  'nape','navy','near','neat','neck','need','nest','news','next','nice','nick','nine',
+  'node','none','noon','nope','norm','nose','note','noun','oath','obey','odds','okay',
+  'omit','once','only','onto','open','oral','ours','oval','oven','over','owed','owls',
+  'owns','pace','pack','pact','page','paid','pail','pain','pair','pale','palm','pane',
+  'pang','pant','park','part','pass','past','path','pave','peak','peal','pear','peas',
+  'peat','peck','peek','peel','peep','peer','pent','peps','perk','perm','pest','pick',
+  'pile','pill','pine','pink','pins','pint','pipe','pity','plan','play','plea','plot',
+  'plow','ploy','plug','plum','plus','poem','poet','poke','pole','poll','pond','pool',
+  'poor','pope','pore','pork','port','pose','posh','post','pour','pout','pram','pray',
+  'prep','prim','prod','prom','prop','puck','puff','pull','pulp','pump','punk','punt',
+  'pure','purl','purr','push','putt','quad','quay','quit','quiz','race','rack','rage',
+  'raid','rail','rain','rake','ramp','rang','rank','rant','rapt','rare','rate','rats',
+  'rays','read','real','ream','reap','rear','reed','reef','reel','rein','rely','rent',
+  'rest','rice','rich','rick','ride','ring','ripe','rise','risk','rite','road','roam',
+  'roar','robe','rock','rode','role','roll','roof','room','root','rope','rose','rosy',
+  'rows','rube','ruby','rude','ruin','rule','rung','runs','runt','rush','rust','ruth',
+  'safe','sage','said','sail','sake','sale','salt','same','sand','sane','sang','sank',
+  'sash','save','says','scan','scar','seal','seam','sean','sear','seat','sect','seed',
+  'seek','seem','seen','seep','seer','sees','self','sell','semi','send','sent','sets',
+  'sewn','shab','shag','shah','sham','shed','shew','shin','ship','shoe','shoo','shop',
+  'shot','show','shut','sick','side','sift','sigh','sign','silk','sill','sing','sink',
+  'sire','site','sits','size','skew','skid','skin','skip','slab','slam','slap','slat',
+  'sled','slim','slip','slit','slot','slow','slug','slum','slur','snag','snap','snip',
+  'snow','snug','soak','soap','soar','sock','soda','sofa','soft','soil','sold','sole',
+  'solo','some','song','sons','soon','soot','sore','sort','soul','soup','sour','sown',
+  'span','spat','spec','spin','spot','spur','stab','star','stat','stay','stem','step',
+  'stir','stop','stow','stud','stun','such','suck','suit','sung','sunk','sure','surf',
+  'swab','swam','swan','swap','sway','swim','sync','tack','tact','tail','take','tale',
+  'talk','tall','tame','tang','tank','tape','taps','tard','tare','tart','task','taxi',
+  'teal','team','tear','tech','teem','teen','tell','temp','tend','tent','term','tern',
+  'test','text','than','that','thaw','them','then','they','thin','this','thru','thus',
+  'tick','tide','tidy','tier','ties','tile','till','tilt','time','tint','tiny','tips',
+  'tire','toad','toes','toil','told','toll','tomb','tone','tong','tons','took','tool',
+  'tops','tore','torn','tort','toss','tour','town','tram','trap','tray','tree','trek',
+  'trig','trim','trio','trip','trod','troy','true','tube','tuck','tues','tugs','tuna',
+  'tune','turf','turk','turn','tusk','tutu','twin','tyke','type','ugly','undo','unit',
+  'unix','upon','urge','used','user','uses','utah','vail','vain','vale','vamp','vane',
+  'vase','vast','veal','veer','veil','vein','vend','vent','verb','very','vest','veto',
+  'vial','vibe','vice','view','vile','vill','vine','vino','viol','visa','vise','void',
+  'volt','vote','wade','wage','wail','wait','wake','wale','walk','wall','wand','want',
+  'ward','warm','warn','warp','wart','wash','wasp','watt','wave','ways','weak','weal',
+  'wear','weed','week','weep','well','went','wept','were','west','wham','what','when',
+  'whim','whip','whir','whit','whom','wick','wide','wife','wild','will','wilt','wind',
+  'wine','wing','wink','wipe','wire','wise','wish','wisp','with','wits','woke','wolf',
+  'wont','wood','woof','wool','word','wore','work','worm','worn','wove','wrap','wren',
+  'yank','yard','yarn','yawn','yeah','year','yell','yelp','yoga','yoke','yolk','yore',
+  'your','zeal','zero','zinc','zone','zoom',
+  // 5 letters
+  'about','above','abuse','actor','acute','adapt','adept','admit','adopt','adult','after','again',
+  'agent','agile','agree','ahead','alarm','album','alert','alien','align','alike','alive','allow',
+  'alone','along','aloud','alpha','altar','alter','amaze','amber','amend','amino','among','ample',
+  'amuse','angel','anger','angle','angry','ankle','annoy','apart','apple','apply','april','apron',
+  'arbor','ardor','arena','argue','arise','armor','aroma','array','arrow','arson','aside','asset',
+  'atlas','atone','attic','audio','audit','avail','avoid','awake','award','aware','awful','axiom',
+  'bacon','badge','baker','balmy','banal','banjo','baron','basic','basin','basis','batch','baton',
+  'beach','beard','beast','began','begin','begun','being','below','bench','berry','bible','binge',
+  'birth','black','blade','blame','blank','blast','bleak','bleed','blend','bless','blind','blink',
+  'bliss','block','blood','bloom','blues','bluff','blunt','blush','board','boast','bonus','boost',
+  'bound','bowel','brain','brand','brass','brave','bread','break','brick','bride','brief','bring',
+  'brisk','broad','broke','brook','broom','brown','brush','build','built','bunch','burst','buyer',
+  'cabin','cable','cache','canal','cargo','carry','catch','cause','cease','cedar','chain','chair',
+  'chalk','chaos','charm','chart','chase','cheap','check','cheek','cheer','chess','chest','chick',
+  'chief','child','chill','chord','chose','chunk','churn','cider','civil','claim','class','clean',
+  'clear','clerk','click','cliff','climb','cling','cloak','clock','close','cloth','cloud','coach',
+  'coast','colon','color','comic','comma','couch','could','count','court','cover','crack','craft',
+  'crane','crash','crave','crawl','crazy','cream','creek','creep','crime','crisp','cross','crowd',
+  'crown','crude','cruel','crush','curry','curse','curve','cycle','daily','dairy','daisy','dance',
+  'death','delay','delta','denim','dense','depth','devil','diary','dirty','ditch','donor','doubt',
+  'dough','dozen','draft','drain','drama','dream','dress','dried','drift','drill','drink','drive',
+  'drove','drown','dwell','eager','eagle','early','earth','eight','elbow','elder','elect','email',
+  'ember','empty','enemy','enjoy','enter','entry','equal','equip','erase','error','essay','event',
+  'every','exact','exile','exist','extra','faint','faith','false','fancy','fault','favor','feast',
+  'fence','fetch','fever','fiber','field','fifth','fifty','fight','final','first','flame','flash',
+  'fleet','flesh','flick','flint','float','flock','flood','floor','flour','fluid','flung','flush',
+  'focus','force','forth','forty','forum','found','frame','frank','fresh','friar','fried','front',
+  'frost','frown','fruit','funny','ghost','giant','given','glass','gleam','glide','globe','gloom',
+  'glory','glove','goods','goose','gorge','grace','grade','grain','grand','grant','grape','graph',
+  'grasp','grass','grate','grave','great','greed','green','greet','grief','grill','grind','groan',
+  'groom','gross','group','grove','grown','guard','guess','guest','guide','guilt','habit','happy',
+  'harsh','heart','heavy','hello','hobby','honey','honor','horse','hotel','house','human','humor',
+  'hurry','ideal','image','imply','index','inner','input','issue','jeans','jewel','joint','jolly',
+  'judge','juice','known','label','labor','large','later','laugh','layer','learn','lease','leash',
+  'least','leave','legal','lemon','level','lever','light','limit','lobby','logic','loose','lower',
+  'loyal','lucky','lunch','magic','major','march','marry','marsh','match','maybe','mayor','meant',
+  'media','mercy','merit','metal','meter','might','model','money','month','motor','mould','mount',
+  'mouse','mouth','movie','mummy','mural','music','naked','nanny','nasty','nerve','never','night',
+  'noble','noise','north','novel','nurse','ocean','offer','often','olive','onion','opera','orbit',
+  'order','organ','other','ought','ounce','outer','owing','owner','paint','panel','panic','pants',
+  'paper','party','paste','patch','pause','peace','peach','penny','phase','phone','photo','piano',
+  'piece','pilot','pitch','place','plain','plane','plant','plate','point','poise','pound','power',
+  'press','price','pride','prime','print','prior','prize','probe','prose','proud','prove','pulse',
+  'punch','pupil','puppy','purse','queen','quest','quick','quiet','quite','raise','rally','ranch',
+  'range','rapid','reach','react','ready','realm','rebel','refer','reign','relax','reply','ridge',
+  'rifle','right','rigid','rival','river','roast','rotor','rough','round','route','royal','rural',
+  'salad','sauce','scale','scare','scene','scent','scoff','scold','scoop','scope','score','scorn',
+  'scout','scrap','screw','sense','serve','seven','shade','shake','shall','shame','shank','shape',
+  'shard','share','shark','sharp','shave','shawl','sheep','sheer','sheet','shelf','shell','shift',
+  'shine','shirt','shock','shone','shoot','shore','short','shout','shown','sight','silly','since',
+  'skate','skill','skirt','skull','slack','slain','slave','sleek','sleep','sleet','slept','slice',
+  'slick','slide','slime','sling','slump','smack','small','smart','smash','smear','smell','smelt',
+  'smile','smirk','smith','smoke','snack','snake','snare','snarl','sneak','sneer','snide','snoop',
+  'snore','snort','snout','solar','solid','solve','sound','south','space','spare','spark','speak',
+  'spear','speed','spell','spend','spent','spice','spill','spine','spire','spite','split','spoil',
+  'spoke','spoof','spool','spoon','sport','spout','spray','sprig','squad','squat','squid','stack',
+  'staff','stage','stain','stair','stake','stale','stalk','stall','stamp','stand','stare','stark',
+  'start','stash','state','steak','steal','steam','steel','steep','steer','stern','stick','stiff',
+  'still','sting','stink','stint','stock','stole','stone','stood','stool','stoop','store','storm',
+  'story','stove','strap','straw','stray','strip','strut','stuck','study','stuff','stump','stunt',
+  'style','suede','sugar','sulky','sunny','super','surge','surly','swear','sweat','sweep','sweet',
+  'swell','swept','swift','swine','swing','swirl','swish','swiss','swoop','sword','swore','sworn',
+  'swung','table','tacky','tally','taste','teach','tease','tense','thank','their','theme','there',
+  'these','thick','thief','thigh','thing','think','third','thong','thorn','those','three','threw',
+  'throb','throw','thumb','thump','tidal','tiger','tight','tired','title','toast','today','tooth',
+  'topic','torch','total','touch','tough','towel','tower','trace','track','trade','trail','train',
+  'trait','tread','treat','trend','trial','tribe','trick','tried','tries','troll','troop','trout',
+  'truck','truly','trump','trunk','trust','truth','tulip','tutor','tweak','tweed','twice','twine',
+  'twist','ulcer','uncle','under','union','unite','until','upper','upset','urban','urged','usher',
+  'usual','vague','valet','valid','value','valve','vapor','vault','venom','verse','video','vigil',
+  'vigor','viper','virus','visit','visor','vista','vital','vivid','vixen','vocal','vodka','vogue',
+  'voice','vowed','vowel','wafer','wagon','waist','waste','watch','water','weave','weigh','weird',
+  'whale','wheat','wheel','where','which','whiff','while','whine','whisk','white','whole','whose',
+  'widow','width','witch','woman','women','world','worry','worse','worth','wound','wreck','wrist',
+  'write','wrong','wrote','yeast','yield','young','youth',
+  // 6 letters
+  'absent','absorb','accent','accept','access','accuse','across','action','active','actual','adhere','adjoin',
+  'adjust','admire','advice','advise','affair','affect','afford','afraid','agency','agenda','almost','always',
+  'amount','anchor','animal','annual','answer','appeal','appear','arcade','around','arrest','arrive','artist',
+  'asleep','aspect','assert','assess','assign','assist','assume','assure','attack','attend','author','autumn',
+  'avenue','bangle','barrel','basket','battle','beauty','beaver','became','become','before','behalf','behave',
+  'behind','belief','belong','beside','better','beyond','bitter','border','borrow','bother','bottle','bottom',
+  'bought','bounce','branch','breath','breeze','bridge','bright','bronze','bubble','bucket','buckle','budget',
+  'bullet','bundle','burden','butter','button','cactus','camera','cancel','cancer','candid','candle','canvas',
+  'carbon','career','carpet','castle','casual','center','chance','change','charge','cheese','choice','choose',
+  'chorus','chosen','chrome','church','cinema','circle','clause','clever','clinic','clutch','coffee','collar',
+  'column','common','corner','cotton','county','couple','course','cousin','create','credit','crisis','critic',
+  'custom','damage','debate','decade','decide','defeat','defend','define','degree','delete','demand','depend',
+  'deputy','derive','desert','design','detail','detect','device','devote','differ','dinner','direct','divide',
+  'doctor','domain','donate','double','easily','either','embark','energy','engage','engine','enough','entire',
+  'escape','exceed','except','excuse','expand','expect','expert','export','expose','extend','family','famous',
+  'father','fellow','fierce','figure','finger','finish','flavor','flight','fluent','follow','forest','forget',
+  'formal','former','freeze','friend','future','garage','garden','gather','genius','gentle','gently','glance',
+  'gospel','ground','growth','guitar','handle','hazard','health','heaven','height','hidden','hollow','honest',
+  'horror','ignore','import','income','indeed','indoor','infant','inform','injury','insect','inside','insist',
+  'insult','intend','island','jewels','jigsaw','joyful','jungle','junior','knight','ladder','launch','lawyer',
+  'league','length','lesson','letter','likely','liquid','listen','little','lively','mammal','manage','manner',
+  'margin','marine','market','master','matter','member','memory','mental','method','middle','minute','mirror',
+  'modern','modest','moment','monkey','mother','motion','murder','muscle','museum','mutual','narrow','nation',
+  'native','needle','notice','object','oblige','oppose','option','orange','origin','ornate','palace','parcel',
+  'pardon','parent','patrol','pencil','people','pepper','period','permit','person','phrase','picnic','please',
+  'pledge','plenty','police','polish','powder','praise','prefer','pretty','priest','prince','prison','public',
+  'puzzle','rather','reason','recall','recent','recess','recipe','record','reduce','reform','refuse','regard',
+  'regime','region','regret','reject','relate','relief','remain','remark','remind','remote','remove','repair',
+  'repeat','report','rescue','resent','resist','resort','result','retire','return','reveal','review','reward',
+  'rocket','sample','scheme','school','scream','screen','search','season','second','secret','secure','select',
+  'settle','severe','should','silver','simple','single','sister','sketch','slight','smooth','source','speech',
+  'spiral','spirit','sponge','spread','spring','sprint','square','squash','stable','stream','street','stress',
+  'strict','stride','strike','string','stroke','stroll','strong','struck','submit','subtle','sudden','suffer',
+  'supper','supply','surrey','survey','symbol','system','tactic','target','tattoo','taught','temper','temple',
+  'tennis','theory','though','thread','threat','throat','throne','throng','ticket','timber','tissue','tomato',
+  'tongue','toward','travel','tumble','twelve','twenty','unable','urgent','useful','vacant','valley','varied',
+  'velvet','vendor','verify','vessel','victim','victor','violin','virgin','virtue','vision','visual','volume',
+  'voyage','walnut','wander','wealth','window','winner','winter','within','wonder','writer','yellow',
+  // 7 letters
+  'ability','absence','academy','account','achieve','acquire','address','advance','against','already','analyst','ancient',
+  'another','anxiety','apology','appoint','approve','arrange','assault','athlete','attempt','average','balance','bargain',
+  'benefit','brother','capital','ceiling','chamber','chapter','citizen','collect','college','cottage','delight','despite',
+  'develop','elegant','express','fashion','fiction','finance','fortune','general','harvest','history','holiday','however',
+  'intense','laundry','leather','liberal','library','luggage','measure','mention','mistake','morning','natural','neglect',
+  'neither','nothing','officer','opinion','patient','pattern','perfect','perform','perhaps','precise','premise','problem',
+  'proceed','pudding','quality','regular','release','reserve','respect','respond','science','section','serious','silence',
+  'similar','special','station','stretch','stumble','subject','support','survive','suspect','sustain','swallow','thought',
+  'through','thunder','tonight','triumph','trouble','typical','utility','vehicle','venture','version','veteran','victory',
+  'village','volcano','welcome','whisper','without','witness',
+  // 8 letters
+  'absolute','academic','accepted','accident','accurate','activity','actually','addition','adequate','ambition','announce','business',
+  'incident','neighbor','patience','struggle','thorough','thousand',
+];
+
+// The set for O(1) lookup; duplicates in the list collapse here.
+export const WORD_SET = new Set(WORDS);
+
+export function isWord(word) {
+  return word.length >= 3 && WORD_SET.has(word);
+}
+
+// Points for a word: base by length, plus a bonus for each golden tile used.
+const BASE = { 3: 10, 4: 25, 5: 50, 6: 90, 7: 140, 8: 200 };
+export function scoreFor(word, goldenCount) {
+  const base = BASE[Math.min(word.length, 8)] ?? 200;
+  return base + 15 * goldenCount;
+}
+
+// Find a path through the board that spells `word` (adjacent cells, each used
+// once, any of the eight directions). Returns the list of [row, col] or null.
+export function findWordPath(board, word) {
+  const rows = board.length;
+  const cols = board[0].length;
+  const letters = word.toLowerCase().split('');
+  const used = Array.from({ length: rows }, () => Array(cols).fill(false));
+  function walk(r, c, i, path) {
+    if (board[r][c].letter !== letters[i] || used[r][c]) return null;
+    used[r][c] = true;
+    path.push([r, c]);
+    if (i === letters.length - 1) return path;
+    for (let dr = -1; dr <= 1; dr++) {
+      for (let dc = -1; dc <= 1; dc++) {
+        if (dr === 0 && dc === 0) continue;
+        const nr = r + dr;
+        const nc = c + dc;
+        if (nr < 0 || nr >= rows || nc < 0 || nc >= cols) continue;
+        const found = walk(nr, nc, i + 1, path);
+        if (found) return found;
+      }
+    }
+    path.pop();
+    used[r][c] = false;
+    return null;
+  }
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      if (board[r][c].letter !== letters[0]) continue;
+      const found = walk(r, c, 0, []);
+      if (found) return found;
+    }
+  }
+  return null;
+}
